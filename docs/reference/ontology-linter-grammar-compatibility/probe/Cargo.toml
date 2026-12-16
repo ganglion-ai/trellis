@@ -1,0 +1,11 @@
+[package]
+name = "repolex-grammar-comparison"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+tree-sitter = "=0.25.10"
+tree-sitter-typescript = "=0.23.2"
+tree-sitter-go = "=0.25.0"
+serde_json = "1"

@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://repolex.ai/ontology/extracts/tree-sitter/tree-sitter/v0.25/lang/go.ttl",
+    "path": "inputs/go.ttl",
+    "sha256": "e8b41c6dc872d3438aa6e91f3efa94d88ff02f041523b33f01c208be6714b48f",
+    "bytes": 28454
+  },
+  {
+    "url": "https://repolex.ai/ontology/extracts/tree-sitter/tree-sitter/v0.25/lang/typescript.ttl",
+    "path": "inputs/typescript.ttl",
+    "sha256": "46f80c7ce3707edf4b928bf2ad79c515af88993cdb7135dec36f0273dd012339",
+    "bytes": 51367
+  }
+]

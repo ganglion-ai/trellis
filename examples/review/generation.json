@@ -1,0 +1,80 @@
+[
+  {
+    "output": "examples/review/typescript.all.ttl",
+    "command": [
+      "./target/release/trls",
+      "--document-uri",
+      "urn:trellis:example:review.ts",
+      "--text",
+      "all",
+      "examples/review/example.ts"
+    ],
+    "exit_code": 0,
+    "bytes": 21908
+  },
+  {
+    "output": "examples/review/typescript.leaves.ttl",
+    "command": [
+      "./target/release/trls",
+      "--document-uri",
+      "urn:trellis:example:review.ts",
+      "--text",
+      "leaves",
+      "examples/review/example.ts"
+    ],
+    "exit_code": 0,
+    "bytes": 21087
+  },
+  {
+    "output": "examples/review/typescript.none.ttl",
+    "command": [
+      "./target/release/trls",
+      "--document-uri",
+      "urn:trellis:example:review.ts",
+      "--text",
+      "none",
+      "examples/review/example.ts"
+    ],
+    "exit_code": 0,
+    "bytes": 20850
+  },
+  {
+    "output": "examples/review/go.all.ttl",
+    "command": [
+      "./target/release/trls",
+      "--document-uri",
+      "urn:trellis:example:review.go",
+      "--text",
+      "all",
+      "examples/review/example.go"
+    ],
+    "exit_code": 0,
+    "bytes": 30202
+  },
+  {
+    "output": "examples/review/go.leaves.ttl",
+    "command": [
+      "./target/release/trls",
+      "--document-uri",
+      "urn:trellis:example:review.go",
+      "--text",
+      "leaves",
+      "examples/review/example.go"
+    ],
+    "exit_code": 0,
+    "bytes": 29148
+  },
+  {
+    "output": "examples/review/go.none.ttl",
+    "command": [
+      "./target/release/trls",
+      "--document-uri",
+      "urn:trellis:example:review.go",
+      "--text",
+      "none",
+      "examples/review/example.go"
+    ],
+    "exit_code": 0,
+    "bytes": 28847
+  }
+]

@@ -1,0 +1,289 @@
+{
+  "go": {
+    "document_uri": "urn:example:loan.go",
+    "source_sha256": "09e3a1ce5821e0a1dc63ca1e2ca87ab1ac356629560d0621b98f5d97a5366136",
+    "identity_input": [
+      "source-rdf-snapshot-v1",
+      "urn:example:loan.go",
+      "09e3a1ce5821e0a1dc63ca1e2ca87ab1ac356629560d0621b98f5d97a5366136",
+      "tree-sitter@0.25.10",
+      "tree-sitter-go@0.25.0:go"
+    ],
+    "identity_utf8_hex": "5b22736f757263652d7264662d736e617073686f742d7631222c2275726e3a6578616d706c653a6c6f616e2e676f222c2230396533613163653538323165306131646336336361316532636138376162316163333536363239353630643036323162393866356439376135333636313336222c22747265652d73697474657240302e32352e3130222c22747265652d7369747465722d676f40302e32352e303a676f225d",
+    "snapshot_sha256": "e2f091bf13bc4bad9f0806c279031eb6151023e0881a9d2bc232eee2d4715530",
+    "named_nodes": 12,
+    "profiles": {
+      "all": {
+        "triples": 164,
+        "sha256": "7332854dd1b46e215ed5950710ca5aee516b530b060fd1f22c8404bde32d3291",
+        "path": "go.all.ttl",
+        "text_count": 12
+      },
+      "leaves": {
+        "triples": 156,
+        "sha256": "ae001046dd682f11b799c0815b2c8b87592a7a0a8d28c81eba519faa9172666e",
+        "path": "go.leaves.ttl",
+        "text_count": 4
+      },
+      "none": {
+        "triples": 152,
+        "sha256": "dd56ef0e4c805194c1a8c33b499b859363152c5b2ae5299c9b199bc525533347",
+        "path": "go.none.ttl",
+        "text_count": 0
+      }
+    },
+    "nodes": [
+      {
+        "path": [],
+        "kind": "source_file",
+        "start": 0,
+        "end": 50,
+        "field": null
+      },
+      {
+        "path": [
+          0
+        ],
+        "kind": "package_clause",
+        "start": 0,
+        "end": 13,
+        "field": null
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "kind": "package_identifier",
+        "start": 8,
+        "end": 13,
+        "field": null
+      },
+      {
+        "path": [
+          1
+        ],
+        "kind": "function_declaration",
+        "start": 14,
+        "end": 49,
+        "field": null
+      },
+      {
+        "path": [
+          1,
+          1
+        ],
+        "kind": "identifier",
+        "start": 19,
+        "end": 26,
+        "field": "name"
+      },
+      {
+        "path": [
+          1,
+          2
+        ],
+        "kind": "parameter_list",
+        "start": 26,
+        "end": 28,
+        "field": "parameters"
+      },
+      {
+        "path": [
+          1,
+          3
+        ],
+        "kind": "type_identifier",
+        "start": 29,
+        "end": 33,
+        "field": "result"
+      },
+      {
+        "path": [
+          1,
+          4
+        ],
+        "kind": "block",
+        "start": 34,
+        "end": 49,
+        "field": "body"
+      },
+      {
+        "path": [
+          1,
+          4,
+          1
+        ],
+        "kind": "statement_list",
+        "start": 36,
+        "end": 47,
+        "field": null
+      },
+      {
+        "path": [
+          1,
+          4,
+          1,
+          0
+        ],
+        "kind": "return_statement",
+        "start": 36,
+        "end": 47,
+        "field": null
+      },
+      {
+        "path": [
+          1,
+          4,
+          1,
+          0,
+          1
+        ],
+        "kind": "expression_list",
+        "start": 43,
+        "end": 47,
+        "field": null
+      },
+      {
+        "path": [
+          1,
+          4,
+          1,
+          0,
+          1,
+          0
+        ],
+        "kind": "true",
+        "start": 43,
+        "end": 47,
+        "field": null
+      }
+    ]
+  },
+  "typescript": {
+    "document_uri": "urn:example:loan.ts",
+    "source_sha256": "7ee6dd6c70367fafafc9257251561730a8e3c05185e5a2405081a9ca07d93773",
+    "identity_input": [
+      "source-rdf-snapshot-v1",
+      "urn:example:loan.ts",
+      "7ee6dd6c70367fafafc9257251561730a8e3c05185e5a2405081a9ca07d93773",
+      "tree-sitter@0.25.10",
+      "tree-sitter-typescript@0.23.2:typescript"
+    ],
+    "identity_utf8_hex": "5b22736f757263652d7264662d736e617073686f742d7631222c2275726e3a6578616d706c653a6c6f616e2e7473222c2237656536646436633730333637666166616663393235373235313536313733306138653363303531383565356132343035303831613963613037643933373733222c22747265652d73697474657240302e32352e3130222c22747265652d7369747465722d7479706573637269707440302e32332e323a74797065736372697074225d",
+    "snapshot_sha256": "47e65c0b5c85944332ae266a0ee91683bb81c966bc24b661cfd158e8e0c7a3f7",
+    "named_nodes": 9,
+    "profiles": {
+      "all": {
+        "triples": 124,
+        "sha256": "2935ca988402d8ab8278205c2469f8172c82465d9c5afa7b682b65549bc9c81d",
+        "path": "typescript.all.ttl",
+        "text_count": 9
+      },
+      "leaves": {
+        "triples": 117,
+        "sha256": "c12c3a8ef8bd386a202f4595c2152e44764053b30de6f05756390b4cedf581f5",
+        "path": "typescript.leaves.ttl",
+        "text_count": 2
+      },
+      "none": {
+        "triples": 115,
+        "sha256": "4f33c8e37c9bbc62d73d1532c4f7bc3ef958b5e4d3282b45bc5ff3fc50d973c2",
+        "path": "typescript.none.ttl",
+        "text_count": 0
+      }
+    },
+    "nodes": [
+      {
+        "path": [],
+        "kind": "program",
+        "start": 0,
+        "end": 45,
+        "field": null
+      },
+      {
+        "path": [
+          0
+        ],
+        "kind": "function_declaration",
+        "start": 0,
+        "end": 44,
+        "field": null
+      },
+      {
+        "path": [
+          0,
+          1
+        ],
+        "kind": "identifier",
+        "start": 9,
+        "end": 16,
+        "field": "name"
+      },
+      {
+        "path": [
+          0,
+          2
+        ],
+        "kind": "formal_parameters",
+        "start": 16,
+        "end": 18,
+        "field": "parameters"
+      },
+      {
+        "path": [
+          0,
+          3
+        ],
+        "kind": "type_annotation",
+        "start": 18,
+        "end": 27,
+        "field": "return_type"
+      },
+      {
+        "path": [
+          0,
+          3,
+          1
+        ],
+        "kind": "predefined_type",
+        "start": 20,
+        "end": 27,
+        "field": null
+      },
+      {
+        "path": [
+          0,
+          4
+        ],
+        "kind": "statement_block",
+        "start": 28,
+        "end": 44,
+        "field": "body"
+      },
+      {
+        "path": [
+          0,
+          4,
+          1
+        ],
+        "kind": "return_statement",
+        "start": 30,
+        "end": 42,
+        "field": null
+      },
+      {
+        "path": [
+          0,
+          4,
+          1,
+          1
+        ],
+        "kind": "true",
+        "start": 37,
+        "end": 41,
+        "field": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "name": "oxrdf",
+    "version": "0.3.5",
+    "source": "registry+https://github.com/rust-lang/crates.io-index",
+    "checksum": "08037a3c3cf580d065caec6a864cf97f51be219862d95c691a48c7543406d675",
+    "dependencies": [
+      "oxilangtag",
+      "oxiri 0.2.11",
+      "rand",
+      "thiserror"
+    ]
+  },
+  {
+    "name": "oxttl",
+    "version": "0.2.5",
+    "source": "registry+https://github.com/rust-lang/crates.io-index",
+    "checksum": "c2f5a5c0e82734bb66c9e2a82839bafca5cc129531c51b92f428a4f43405793d",
+    "dependencies": [
+      "memchr",
+      "oxilangtag",
+      "oxiri 0.2.11",
+      "oxrdf",
+      "thiserror"
+    ]
+  },
+  {
+    "name": "tree-sitter",
+    "version": "0.25.10",
+    "source": "registry+https://github.com/rust-lang/crates.io-index",
+    "checksum": "78f873475d258561b06f1c595d93308a7ed124d9977cb26b148c2084a4a3cc87",
+    "dependencies": [
+      "cc",
+      "regex",
+      "regex-syntax",
+      "serde_json",
+      "streaming-iterator",
+      "tree-sitter-language"
+    ]
+  },
+  {
+    "name": "tree-sitter-go",
+    "version": "0.25.0",
+    "source": "registry+https://github.com/rust-lang/crates.io-index",
+    "checksum": "c8560a4d2f835cc0d4d2c2e03cbd0dde2f6114b43bc491164238d333e28b16ea",
+    "dependencies": [
+      "cc",
+      "tree-sitter-language"
+    ]
+  },
+  {
+    "name": "tree-sitter-typescript",
+    "version": "0.23.2",
+    "source": "registry+https://github.com/rust-lang/crates.io-index",
+    "checksum": "6c5f76ed8d947a75cc446d5fccd8b602ebf0cde64ccf2ffa434d873d7a575eff",
+    "dependencies": [
+      "cc",
+      "tree-sitter-language"
+    ]
+  }
+]

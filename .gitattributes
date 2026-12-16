@@ -1,0 +1,5 @@
+# Source-coordinate fixtures intentionally contain CRLF; preserve exact bytes.
+tests/fixtures/acceptance-broad.ts -text whitespace=cr-at-eol
+tests/fixtures/acceptance-broad.go -text whitespace=cr-at-eol
+# Captured upstream vocabulary bytes include a final blank line; do not rewrite.
+vocab/core.ttl -text whitespace=-blank-at-eof
